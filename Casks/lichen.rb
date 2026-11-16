@@ -1,10 +1,10 @@
 cask "lichen" do
-  version "0.5.0"
-  sha256 "529cc8d3f904ab9a65afd827170476f045e355d1d844c072f1a1e06041755b33"
+  version "0.6.0"
+  sha256 "932947b54edc409917e0a5fb4e106c2d0806bd7f22bd646f49b8a5a1e65d1150"
 
   url "https://github.com/namecoder1/lichen/releases/download/v#{version}/Lichen-#{version}.zip"
   name "Lichen"
-  desc "Sfondo animato che fa crescere un paesaggio attorno alle icone del desktop"
+  desc "Animated wallpaper that grows a landscape around desktop icons"
   homepage "https://github.com/namecoder1/lichen"
 
   auto_updates true
