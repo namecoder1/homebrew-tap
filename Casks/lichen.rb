@@ -1,6 +1,6 @@
 cask "lichen" do
-  version "0.6.0"
-  sha256 "932947b54edc409917e0a5fb4e106c2d0806bd7f22bd646f49b8a5a1e65d1150"
+  version "0.7.0"
+  sha256 "47b7e9eb9ba9d307b0d9b30aaba066672778e1a7e631cfad8fce99ee9d209085"
 
   url "https://github.com/namecoder1/lichen/releases/download/v#{version}/Lichen-#{version}.zip"
   name "Lichen"
