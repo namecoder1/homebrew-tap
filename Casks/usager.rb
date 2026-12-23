@@ -1,6 +1,6 @@
 cask "usager" do
-  version "0.1.2"
-  sha256 "c26499a8dc44ad19f60c33b194d154b44e938232a27e1754c98bd492c5bb3764"
+  version "1.0"
+  sha256 "5b5c05202c56166db635a037252376d318781e9810881bb58f68ee783cffefe3"
 
   url "https://github.com/namecoder1/usager-releases/releases/download/v#{version}/Usager.zip"
   name "Usager"
@@ -11,6 +11,7 @@ cask "usager" do
   depends_on macos: :tahoe
 
   app "Usager.app"
+  binary "#{appdir}/Usager.app/Contents/Resources/usager.sh", target: "usager"
 
   uninstall launchctl: "app.usager.wake",
             quit:      "app.usager.mac",
