@@ -1,6 +1,6 @@
 cask "usager" do
-  version "1.0.1"
-  sha256 "acaa63dd78b4bc5bfe824d9bfefa2a98f34d4b49ba65061b7879f2b65f71215e"
+  version "1.0.2"
+  sha256 "800fd7d30ac37abacd6feed21b30821ee8f9b4cb038e7dde375b4a85552d522d"
 
   url "https://github.com/namecoder1/usager-releases/releases/download/v#{version}/Usager.zip"
   name "Usager"
@@ -8,7 +8,7 @@ cask "usager" do
   homepage "https://usager.pages.dev/"
 
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   app "Usager.app"
   binary "#{appdir}/Usager.app/Contents/Resources/usager.sh", target: "usager"
