@@ -1,6 +1,6 @@
 cask "usager" do
-  version "1.0.2"
-  sha256 "800fd7d30ac37abacd6feed21b30821ee8f9b4cb038e7dde375b4a85552d522d"
+  version "1.1"
+  sha256 "b493c582218cb16f26cbaaaa8c87966178ed90ca6bd272febb6f874b4ef5365b"
 
   url "https://github.com/namecoder1/usager-releases/releases/download/v#{version}/Usager.zip"
   name "Usager"
